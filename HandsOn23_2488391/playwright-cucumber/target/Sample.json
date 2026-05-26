@@ -1,0 +1,178 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "launch-application;scenario-one---valid",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Scenario One - Valid",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User launches Chrome browser",
+            "match": {
+              "location": "steps\\lauchSteps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1919928500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User enters \"https://demoqa.com/text-box\"",
+            "match": {
+              "location": "steps\\lauchSteps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3973471700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "Page should be displayed",
+            "match": {
+              "location": "steps\\lauchSteps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1008195999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Test",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "launch-application;scenario-one---valid",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Scenario One - Valid",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "User launches Chrome browser",
+            "match": {
+              "location": "steps\\lauchSteps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1501451700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "User enters \"https://demoqa.com/text-box\"",
+            "match": {
+              "location": "steps\\lauchSteps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3347036000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "Page should be displayed",
+            "match": {
+              "location": "steps\\lauchSteps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1102737300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Test",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "launch-application;scenario-two---valid",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "Scenario Two - Valid",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 22,
+            "name": "User launches Chrome browser",
+            "match": {
+              "location": "steps\\lauchSteps.js:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1661400499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 23,
+            "name": "User enters \"https://demoqa.com/text-box\"",
+            "match": {
+              "location": "steps\\lauchSteps.js:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2547505800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 24,
+            "name": "Page should be displayed",
+            "match": {
+              "location": "steps\\lauchSteps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 815249499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regression",
+            "line": 20
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "launch-application",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Launch Application",
+    "tags": [],
+    "uri": "features\\LaunchApp.feature"
+  }
+]

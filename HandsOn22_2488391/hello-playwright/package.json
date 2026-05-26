@@ -1,0 +1,8 @@
+
+{
+  "name": "hello-playwright",
+  "version": "1.0.0",
+  "scripts": {
+    "hello": "node hello.js"
+  }
+}

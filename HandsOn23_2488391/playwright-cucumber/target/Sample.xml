@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<testsuite name="Cucumber" time="7.624" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-10T03:08:55.279Z">
+  <testcase classname="Launch Application" name="Scenario Two - Valid" time="7.614">
+    <system-out><![CDATA[Given User launches Chrome browser..........................................passed
+When User enters "https://demoqa.com/text-box"..............................passed
+Then Page should be displayed...............................................passed]]></system-out>
+  </testcase>
+</testsuite>
